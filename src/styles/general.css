@@ -1,0 +1,47 @@
+#map-container {
+    position: relative;
+    display: inline-block;
+}
+
+#map-image {
+    size: 80%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+}
+
+.hotspot {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    /*background-color: red;*/
+    border: 3px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.popout {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    width: 160px;
+    padding: 6px;
+    border-radius: 8px;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.25s ease-out;
+    z-index: 10;
+}
+
+.gym-location {
+    size: 100%;
+    height: auto;
+    display: block;
+}
+
+.hotspot:hover .popout {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
